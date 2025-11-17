@@ -1,0 +1,47 @@
+                Testing techniques
+* requirements are incomplete or rapidly changing
+* There is a limited time for formal test design
+* Exploratory or investigative testing is needed
+Exploratory testing:
+       Testing without predesigned test case relying on the testers experience and intuition
+Error guessing :
+       using experience to predict potential errors and create test cases.
+ad hoc testing 
+       Informal testing without documentation or planning.
+user pair testing :
+       Testing with a user or stakeholder to gain insights .
+session based testing :
+      Testing in focused sessions with specific goals. 
+
+
+            Defect life cycle
+The defect life cycle also known as the bug life cycle is the process a defect goes through from identification to resolution 
+* New
+    defect is identified and reported
+* Assigned
+      defect is assigned to a developer 
+* Open
+      Developer starts working on the defect
+* In progress
+     developer fixes the defect
+* Fixed
+     defect is resolved 
+* Pending retest
+      defect is ready for retesting
+* Retest
+     tester verifies the fix
+* verified
+      defect is confirmed fixed
+* Closed 
+      defect is resolved and closed
+* Reopen
+     defect reappears or not fully fixed.
+
+
+
+             Test metrics
+ Test matrics are quantitative measures used to evaluate the effectiveness and efficiency of testing processes 
+    * define clear goals,align metrics with project goals
+    * use relevant metrics, choose metrics that matter
+    * regularly review and adjust metrics 
+    * Communication effectively ,share metrics with stakeholders 
